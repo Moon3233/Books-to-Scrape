@@ -1,0 +1,24 @@
+# Environnement virtuel
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Données générées (exigence projet)
+*.csv
+
+# Environnement
+.env
+.env.local
+*.log
+de
