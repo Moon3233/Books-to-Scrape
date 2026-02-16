@@ -17,6 +17,7 @@ build/
 # Données générées (exigence projet)
 *.csv
 data/
+images/
 
 # Environnement
 .env
