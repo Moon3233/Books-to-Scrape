@@ -16,9 +16,9 @@ build/
 
 # Données générées (exigence projet)
 *.csv
+data/
 
 # Environnement
 .env
 .env.local
 *.log
-de
